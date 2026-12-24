@@ -9519,14 +9519,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 2,
+      "minute": 30,
+      "distance": 30,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.783201100312496,
+      "gps_longitude": -119.20777692060621
     },
-    "location_string": null,
+    "location_string": "2:30 30', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/pbkat0cmeq/jpeg/a2IVI0000038Cez2AE-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9550,14 +9550,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 9,
+      "minute": 30,
+      "distance": 30,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.78331303795083,
+      "gps_longitude": -119.20792546759486
     },
-    "location_string": null,
+    "location_string": "9:30 30', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/xmqfdap8o0/jpeg/a2IVI0000038EFN2A2-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9581,14 +9581,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 7,
+      "minute": 30,
+      "distance": 50,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.78324167037056,
+      "gps_longitude": -119.20805180475529
     },
-    "location_string": null,
+    "location_string": "7:30 50', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/vhthz6cyo7/jpeg/a2IVI0000038Eth2AE-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9612,14 +9612,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 6,
+      "minute": 0,
+      "distance": 45,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.78315466581465,
+      "gps_longitude": -119.20798578636456
     },
-    "location_string": null,
+    "location_string": "6:00 45', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/tdtdr4ibwr/jpeg/a2IVI0000038MBJ2A2-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9705,14 +9705,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 6,
+      "minute": 0,
+      "distance": 100,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.783047923878094,
+      "gps_longitude": -119.20812608040018
     },
-    "location_string": null,
+    "location_string": "6:00 100', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/60zz4pzgai/jpeg/a2IVI000003AwFV2A0-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9798,14 +9798,14 @@
     "program": "ManPavGrant",
     "donation_link": "https://www.lookingup.art/donate",
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 12,
+      "minute": 0,
+      "distance": 20,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.783280815156985,
+      "gps_longitude": -119.20781998374106
     },
-    "location_string": null,
+    "location_string": "12:00 20', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/vvv17yuxyt/jpeg/a2IVI000003Cief2AC-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9829,14 +9829,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 4,
+      "minute": 30,
+      "distance": 10,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.78321461942902,
+      "gps_longitude": -119.20787091297035
     },
-    "location_string": null,
+    "location_string": "4:30 10', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/e0odlve0bz/jpeg/a2IVI000003D3Pq2AK-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9860,14 +9860,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 12,
+      "minute": 0,
+      "distance": 30,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.78330022272705,
+      "gps_longitude": -119.20779447558924
     },
-    "location_string": null,
+    "location_string": "12:00 30', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/n2lqswav9q/jpeg/a2IVI000003D4C92AK-1.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9891,14 +9891,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 6,
+      "minute": 0,
+      "distance": 0,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.783242,
+      "gps_longitude": -119.207871
     },
-    "location_string": null,
+    "location_string": "6:00 0', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/s3suozmzev/jpeg/a2IVI000003E4bX2AS-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9922,14 +9922,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 6,
+      "minute": 0,
+      "distance": 8,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.78322647393092,
+      "gps_longitude": -119.20789140648687
     },
-    "location_string": null,
+    "location_string": "6:00 8', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/juxknx6mw0/jpeg/a2IVI000003ErAn2AK-1.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
@@ -9953,14 +9953,14 @@
     "program": "ManPavGrant",
     "donation_link": null,
     "location": {
-      "hour": null,
-      "minute": null,
-      "distance": null,
-      "category": null,
-      "gps_latitude": 0.0,
-      "gps_longitude": 0.0
+      "hour": 6,
+      "minute": 0,
+      "distance": 0,
+      "category": "Man Pavilion",
+      "gps_latitude": 40.783242,
+      "gps_longitude": -119.207871
     },
-    "location_string": null,
+    "location_string": "6:00 0', Man Pavilion",
     "images": [
       {
         "thumbnail_url": "https://burningman.widen.net/content/9cmslhanne/jpeg/a2IVI000003ErsL2AS-Final.jpeg?w=640&keep=c&crop=yes&color=cccccc&quality=80&u=r3rtjx",
